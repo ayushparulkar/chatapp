@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Chat Room</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="/socket.io/socket.io.js"></script>
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+<h2>Real-Time Chat</h2>
+
+<ul id="messages"></ul>
+
+<p id="typing"></p>
+
+<input id="msg" placeholder="Type message...">
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+<script src="client.js"></script>
+
+</body>
+
+</html>
